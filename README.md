@@ -11,6 +11,13 @@
 - Python 3.8+
 - PushPlus 实名账号，获取 token：https://www.pushplus.plus
 
+## 运行
+- python monitor.py
+
+## 首次运行说明
+运行后会出现对应弹窗引导，对应填写内容即可
+注：本程序为本地运行的个人自动化工具，因此不用担心您的信息泄露
+
 ## 安装
 
 ```bash
